@@ -1,0 +1,33 @@
+{
+	"name": "prompt-reformulateur",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Reformule une demande brute en prompt efficace, avec les controles du plugin workflow-guard.",
+	"scripts": {
+		"build": "bunx openchamber-guest-bundle panel/main.ts panel/main.js",
+		"test": "bun test",
+		"check": "bunx openchamber-guest-check"
+	},
+	"dependencies": {
+		"@openchamber/sdk": "2.8.0"
+	},
+	"openchamber": {
+		"apiVersion": 1,
+		"engines": {
+			"openchamber": ">=2.8.0"
+		},
+		"id": "prompt-reformulateur",
+		"name": "Reformulateur",
+		"icon": "magic",
+		"contributes": {
+			"panel": {
+				"entry": "panel/index.html"
+			},
+			"capabilities": [
+				"prompt",
+				"model"
+			]
+		}
+	}
+}
